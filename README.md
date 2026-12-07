@@ -38,3 +38,18 @@ Pour publier gratuitement avec GitHub Pages, configurer ensuite une action de d�
 
 ## Important
 Cette version stocke les données dans le navigateur utilisé. Elle ne synchronise pas les données entre plusieurs appareils et ne comporte pas encore de comptes utilisateurs ni de base de données distante. Exportez régulièrement le fichier JSON via le bouton de sauvegarde. Les suppressions de ventes dans l'historique ne rétablissent pas automatiquement le stock.
+
+
+## Déploiement automatique sur GitHub Pages
+
+Cette archive inclut le workflow `.github/workflows/deploy.yml` et une configuration Vite
+avec un chemin relatif (`base: './'`) pour éviter les liens cassés dans un dépôt GitHub.
+
+1. Décompresser l'archive.
+2. Envoyer **tout le contenu** du dossier dans le dépôt GitHub (y compris le dossier caché `.github`).
+3. Dans GitHub, ouvrir **Settings → Pages**.
+4. Dans **Build and deployment → Source**, choisir **GitHub Actions**.
+5. Vérifier l'onglet **Actions** : le workflow doit finir avec une coche verte.
+6. Ouvrir l'adresse GitHub Pages affichée dans **Settings → Pages**.
+
+Ne pas envoyer uniquement le ZIP dans le dépôt : il faut envoyer les fichiers décompressés.
